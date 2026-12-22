@@ -14,10 +14,10 @@ Outputs written to artifacts/:
 Run: python train_model.py
 """
 
-import json  # Imports json to save metrics and metadata files.
+import json  
 
-import joblib  # Imports joblib to save trained models to disk.
-import matplotlib  # Imports matplotlib for plots.
+import joblib  
+import matplotlib 
 matplotlib.use("Agg")  # Uses a non-interactive backend so plots can be saved without a window.
 import matplotlib.pyplot as plt  # Imports the plotting interface.
 import numpy as np  # Imports numpy for numerical operations on arrays.
