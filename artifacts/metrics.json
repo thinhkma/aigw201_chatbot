@@ -1,0 +1,54 @@
+{
+  "dataset": {
+    "name": "IBM HR Analytics Employee Attrition & Performance",
+    "rows": 1470,
+    "features_used": 30,
+    "attrition_rate": 0.1612
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true,
+    "train_rows": 1176,
+    "test_rows": 294
+  },
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.7517,
+      "precision": 0.3488,
+      "recall": 0.6383,
+      "f1": 0.4511,
+      "roc_auc": 0.8032,
+      "confusion_matrix": [
+        [
+          191,
+          56
+        ],
+        [
+          17,
+          30
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n Stayed (No)      0.918     0.773     0.840       247\n  Left (Yes)      0.349     0.638     0.451        47\n\n    accuracy                          0.752       294\n   macro avg      0.634     0.706     0.645       294\nweighted avg      0.827     0.752     0.777       294\n"
+    },
+    "random_forest": {
+      "accuracy": 0.8469,
+      "precision": 0.625,
+      "recall": 0.1064,
+      "f1": 0.1818,
+      "roc_auc": 0.7903,
+      "confusion_matrix": [
+        [
+          244,
+          3
+        ],
+        [
+          42,
+          5
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n Stayed (No)      0.853     0.988     0.916       247\n  Left (Yes)      0.625     0.106     0.182        47\n\n    accuracy                          0.847       294\n   macro avg      0.739     0.547     0.549       294\nweighted avg      0.817     0.847     0.798       294\n"
+    }
+  },
+  "best_model": "logistic_regression"
+}

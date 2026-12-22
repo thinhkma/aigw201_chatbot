@@ -1,0 +1,246 @@
+{
+  "target": "Attrition",
+  "columns": [
+    "Age",
+    "BusinessTravel",
+    "DailyRate",
+    "Department",
+    "DistanceFromHome",
+    "Education",
+    "EducationField",
+    "EnvironmentSatisfaction",
+    "Gender",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobRole",
+    "JobSatisfaction",
+    "MaritalStatus",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "OverTime",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "numeric_columns": [
+    "Age",
+    "DailyRate",
+    "DistanceFromHome",
+    "Education",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "categorical_columns": [
+    "BusinessTravel",
+    "Department",
+    "EducationField",
+    "Gender",
+    "JobRole",
+    "MaritalStatus",
+    "OverTime"
+  ],
+  "defaults": {
+    "Age": 36,
+    "BusinessTravel": "Travel_Rarely",
+    "DailyRate": 802,
+    "Department": "Research & Development",
+    "DistanceFromHome": 7,
+    "Education": 3,
+    "EducationField": "Life Sciences",
+    "EnvironmentSatisfaction": 3,
+    "Gender": "Male",
+    "HourlyRate": 66,
+    "JobInvolvement": 3,
+    "JobLevel": 2,
+    "JobRole": "Sales Executive",
+    "JobSatisfaction": 3,
+    "MaritalStatus": "Married",
+    "MonthlyIncome": 4919,
+    "MonthlyRate": 14235,
+    "NumCompaniesWorked": 2,
+    "OverTime": "No",
+    "PercentSalaryHike": 14,
+    "PerformanceRating": 3,
+    "RelationshipSatisfaction": 3,
+    "StockOptionLevel": 1,
+    "TotalWorkingYears": 10,
+    "TrainingTimesLastYear": 3,
+    "WorkLifeBalance": 3,
+    "YearsAtCompany": 5,
+    "YearsInCurrentRole": 3,
+    "YearsSinceLastPromotion": 1,
+    "YearsWithCurrManager": 3
+  },
+  "best_model": "logistic_regression",
+  "best_model_metrics": {
+    "accuracy": 0.7517,
+    "precision": 0.3488,
+    "recall": 0.6383,
+    "f1": 0.4511,
+    "roc_auc": 0.8032,
+    "confusion_matrix": [
+      [
+        191,
+        56
+      ],
+      [
+        17,
+        30
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n Stayed (No)      0.918     0.773     0.840       247\n  Left (Yes)      0.349     0.638     0.451        47\n\n    accuracy                          0.752       294\n   macro avg      0.634     0.706     0.645       294\nweighted avg      0.827     0.752     0.777       294\n"
+  },
+  "feature_importance": {
+    "logistic_regression": [
+      {
+        "feature": "JobRole_Research Director",
+        "value": -1.46568
+      },
+      {
+        "feature": "JobRole_Laboratory Technician",
+        "value": 1.19433
+      },
+      {
+        "feature": "JobRole_Sales Representative",
+        "value": 1.12062
+      },
+      {
+        "feature": "BusinessTravel_Non-Travel",
+        "value": -0.99389
+      },
+      {
+        "feature": "OverTime_No",
+        "value": -0.89281
+      },
+      {
+        "feature": "EducationField_Other",
+        "value": -0.79811
+      },
+      {
+        "feature": "BusinessTravel_Travel_Frequently",
+        "value": 0.78757
+      },
+      {
+        "feature": "OverTime_Yes",
+        "value": 0.76152
+      },
+      {
+        "feature": "EducationField_Human Resources",
+        "value": 0.72113
+      },
+      {
+        "feature": "JobRole_Healthcare Representative",
+        "value": -0.6472
+      },
+      {
+        "feature": "TotalWorkingYears",
+        "value": -0.62023
+      },
+      {
+        "feature": "JobLevel",
+        "value": 0.60743
+      },
+      {
+        "feature": "YearsSinceLastPromotion",
+        "value": 0.50253
+      },
+      {
+        "feature": "MaritalStatus_Divorced",
+        "value": -0.48223
+      },
+      {
+        "feature": "JobRole_Human Resources",
+        "value": 0.46389
+      }
+    ],
+    "random_forest": [
+      {
+        "feature": "MonthlyIncome",
+        "value": 0.07003
+      },
+      {
+        "feature": "Age",
+        "value": 0.0601
+      },
+      {
+        "feature": "TotalWorkingYears",
+        "value": 0.05511
+      },
+      {
+        "feature": "DailyRate",
+        "value": 0.04981
+      },
+      {
+        "feature": "YearsAtCompany",
+        "value": 0.04709
+      },
+      {
+        "feature": "HourlyRate",
+        "value": 0.04437
+      },
+      {
+        "feature": "DistanceFromHome",
+        "value": 0.04385
+      },
+      {
+        "feature": "MonthlyRate",
+        "value": 0.04223
+      },
+      {
+        "feature": "YearsWithCurrManager",
+        "value": 0.0376
+      },
+      {
+        "feature": "NumCompaniesWorked",
+        "value": 0.03608
+      },
+      {
+        "feature": "StockOptionLevel",
+        "value": 0.03256
+      },
+      {
+        "feature": "PercentSalaryHike",
+        "value": 0.03071
+      },
+      {
+        "feature": "OverTime_Yes",
+        "value": 0.03015
+      },
+      {
+        "feature": "OverTime_No",
+        "value": 0.02986
+      },
+      {
+        "feature": "YearsInCurrentRole",
+        "value": 0.02838
+      }
+    ]
+  }
+}

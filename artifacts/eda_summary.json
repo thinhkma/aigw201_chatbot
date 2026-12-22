@@ -1,0 +1,44 @@
+{
+  "rows": 1470,
+  "columns_raw": 35,
+  "columns_after_drop": 31,
+  "missing_values": 0,
+  "duplicated_rows": 0,
+  "attrition_yes": 237,
+  "attrition_no": 1233,
+  "attrition_rate": 0.1612,
+  "attrition_rate_by_department": {
+    "Sales": 0.2063,
+    "Human Resources": 0.1905,
+    "Research & Development": 0.1384
+  },
+  "attrition_rate_by_overtime": {
+    "No": 0.1044,
+    "Yes": 0.3053
+  },
+  "attrition_rate_by_jobrole": {
+    "Sales Representative": 0.3976,
+    "Laboratory Technician": 0.2394,
+    "Human Resources": 0.2308,
+    "Sales Executive": 0.1748,
+    "Research Scientist": 0.161,
+    "Manufacturing Director": 0.069,
+    "Healthcare Representative": 0.0687,
+    "Manager": 0.049,
+    "Research Director": 0.025
+  },
+  "top_correlations_with_attrition": {
+    "TotalWorkingYears": -0.1711,
+    "JobLevel": -0.1691,
+    "YearsInCurrentRole": -0.1605,
+    "MonthlyIncome": -0.1598,
+    "Age": -0.1592,
+    "YearsWithCurrManager": -0.1562,
+    "StockOptionLevel": -0.1371,
+    "YearsAtCompany": -0.1344
+  },
+  "mean_monthly_income": {
+    "stayed": 6832.7,
+    "left": 4787.1
+  }
+}
